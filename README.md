@@ -42,7 +42,7 @@ Veriler [Open-Meteo](https://open-meteo.com/) üzerinden alınır. Ücretsizdir 
 Bilgisayarınızda [Rust](https://www.rust-lang.org/tr/tools/install) kurulu olmalıdır.
 
 ```bash
-git clone https://github.com/<kullanici-adiniz>/dunya-hava-durumu.git
+git clone https://github.com/kayikkiran/dunya-hava-durumu.git
 cd dunya-hava-durumu
 cargo build --release
 ```
