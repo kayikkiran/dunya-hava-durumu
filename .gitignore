@@ -1,0 +1,11 @@
+# Derleme çıktıları
+/target
+
+# IDE dosyaları
+.idea/
+.vscode/
+*.iml
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
